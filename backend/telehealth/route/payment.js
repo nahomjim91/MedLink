@@ -10,7 +10,7 @@ const { TransactionModel } = require('../models/transactionAndRefund'); // Adjus
 dotenv.config();
 
 // Import your existing payment configuration
-const CHAPA_AUTH_KEY = "CHASECK_TEST-SZL3DthorQlMCC0X3l95fgnCpEz75TZj"
+const CHAPA_AUTH_KEY = process.env.CHAPA_SECRET_KEY;
 const CHAPA_BASE_URL = 'https://api.chapa.co/v1';
 
 // Helper function to create Chapa headers (reuse from payments.js)
