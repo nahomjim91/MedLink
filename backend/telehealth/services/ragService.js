@@ -42,8 +42,7 @@ class RAGService {
 
       // Initialize LLM
       const openRouterApiKey =
-        process.env.OPENROUTER_API_KEY ||
-        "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";
+        process.env.OPENROUTER_API_KEY;
 
       this.model = new ChatOpenAI({
         modelName: "deepseek/deepseek-chat-v3-0324:free",
