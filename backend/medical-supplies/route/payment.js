@@ -8,7 +8,7 @@ const dotenv = require('dotenv');
 dotenv.config();
 
 // Chapa configuration
-const CHAPA_AUTH_KEY = "CHASECK_TEST-SZL3DthorQlMCC0X3l95fgnCpEz75TZj"//process.env.CHAPA_SECRET_KEY;
+const CHAPA_AUTH_KEY = process.env.CHAPA_SECRET_KEY;
 const CHAPA_BASE_URL = 'https://api.chapa.co/v1';
 
 // Helper function to create Chapa headers
